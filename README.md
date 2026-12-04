@@ -60,7 +60,7 @@ Servers built from a different CoA core (for example the CoA Server Manager's fo
 
 ## Tools (`tools/`)
 
-Requirements: Python 3 (standard library only), and Lua 5.1 for the stock-index and test scripts. Set `COA_CLIENT` to your client folder if it isn't `D:\COA Client`.
+Requirements: Python 3 (standard library only), and Lua 5.1 for the stock-index and test scripts. Set `COA_CLIENT` to your client folder if it isn't `/mnt/SKYdrive/WoWServer/Client`.
 
 | Script | Does |
 |---|---|

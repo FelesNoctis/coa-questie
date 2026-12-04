@@ -9,7 +9,7 @@ import glob, os, struct, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from mpq import MPQ
 
-DATA = os.path.join(os.environ.get("COA_CLIENT", r"D:\COA Client"), "Data")  # set COA_CLIENT to your client folder
+DATA = os.path.join(os.environ.get("COA_CLIENT", r"/mnt/SKYdrive/WoWServer/Client"), "Data")  # set COA_CLIENT to your client folder
 
 
 def read_dbc(name):
